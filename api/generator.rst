@@ -1,7 +1,7 @@
 generator
 ========
 
-`Source code <https://github.com/TartanLlama/expected/blob/master/tl/generator.hpp>`_
+`Source code <https://github.com/TartanLlama/generator/blob/main/include/tl/generator.hpp>`_
 
 ranges-compatible generator type built on C++20 coroutines.
 

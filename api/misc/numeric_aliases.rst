@@ -1,7 +1,7 @@
 numeric_aliases
 ===============
 
-`Source code <https://github.com/TartanLlama/tl/blob/master/include/tl/numeric_alias.hpp>`_
+`Source code <https://github.com/TartanLlama/tl/blob/master/include/tl/numeric_aliases.hpp>`_
 
 Rust-style numeric aliases.
 
