@@ -3,7 +3,7 @@ overload
 
 `Source code <https://github.com/TartanLlama/tl/blob/master/include/tl/overload.hpp>`_
 
-A rudimentary implementation of `overload <http://open-std.org/JTC1/SC22/WG21/docs/papers/2016/p0051r2.pdf>`_.
+A rudimentary implementation of `overload <https://open-std.org/JTC1/SC22/WG21/docs/papers/2016/p0051r2.pdf>`_.
 
 Used for in-place visitation of `std::variant`: ::
 

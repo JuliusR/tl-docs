@@ -21,7 +21,7 @@ A `static_assert` helper.
         }
 
     The above code is ill-formed, no diagnostic required due to 
-    `[temp.res]/8.1 <http://eel.is/c++draft/temp#res-8.1>`_:
+    `[temp.res]/8.1 <https://eel.is/c++draft/temp#res-8.1>`_:
 
         The program is ill-formed, no diagnostic required, if: 
         
